@@ -1,0 +1,151 @@
+/* Universal Styles */
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: 16px;
+}
+
+@font-face {
+    font-family: Poppins-Medium;
+    src: url(fonts/Poppins-Medium.otf);
+}
+
+@font-face {
+    font-family: Droid-Bold;
+    src: url("fonts/DroidSerif-Bold.ttf");
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url("fonts/Poppins-Regular.otf");
+}
+
+h1{
+    font-family: "Droid-Bold", sans-serif;
+    text-align: center;
+}
+
+h2{
+    font-family: "Droid-Bold", sans-serif;
+}
+
+p{
+    font-family: Poppins, sans-serif;
+}
+
+/* Nav Bar */
+
+.nav-list{
+    list-style-type: none;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    background-color: #0F172A;
+    width: 100%;
+    justify-content: end;
+}
+
+.nav-list a{
+    display: block;
+    color: #EAB308;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-family: "Poppins-Medium", sans-serif;
+}
+
+.nav-list a:hover{
+    background-color: #EAB308;
+    color: #0F172A;
+}
+
+.logo{
+    width: 15%;
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    top: 0px;
+}
+
+.nav-bar{
+    display: flex;
+}
+
+/* Hero Section */
+
+.hero{
+    background-image: url("images/hero.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 31.25rem;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-content{
+    position: relative;
+    top: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0F172A;   
+    color: #EAB308;
+    opacity: 0.95;
+}
+
+.book-btn{
+    width: 120px;
+    height: 50px;
+    margin-bottom: 20px;
+    background-color: #EAB308;
+    color: #0F172A;
+    font-family: "Poppins-Medium", sans-serif;
+}
+
+.book-btn:hover{
+    color: #E5E7EB;
+}
+
+/* Images */
+
+.room-img{
+    width: 500px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+
+.room-img img{
+    max-width: 100%;
+}
+
+/* Featured Rooms Section */
+
+.featured-rooms{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.pharaoh{
+    width: 500px;
+    text-align: center;
+}
+
+.detective{
+    width: 500px;
+    height: auto;
+    text-align: center;
+}
+
+.space{
+    width: 500px;
+    text-align: center;
+}
+
+
+
